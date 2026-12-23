@@ -1,6 +1,4 @@
-# Data Literacy Academy
-
-**by Data Lab Global · The Gambia**
+![Data Literacy Academy, by Data Lab Global, The Gambia. Turning Data Into Decisions.](https://raw.githubusercontent.com/datalabglobal-academy/.github/main/profile/banner.png)
 
 We teach people to turn data into decisions, using the kind of problems that statistics offices, ministries and organisations across Africa face every day.
 

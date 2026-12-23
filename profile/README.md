@@ -16,6 +16,8 @@ Five projects, each ending in work you can show an employer.
 
 **New to data?** Start with Project 1. It needs only Excel. The projects build on each other, so take them in order.
 
+**Want more Excel practice?** Try [Schools and teachers](https://github.com/datalabglobal-academy/excel-02-schools): where are teachers needed most, and are girls and boys enrolled equally?
+
 ## Our data
 
 All project data are synthetic. They imitate Gambian patterns, contain no real people or households, and are not official statistics. Each project has problems for you to find, just as real data do.
